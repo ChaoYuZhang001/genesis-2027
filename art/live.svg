@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 170 29" width="170" height="29" role="img" aria-label="在线 PLAY WEBGL 2">
+  <rect x=".5" y=".5" width="169" height="28" rx="6" fill="#111d33" stroke="#86dcd2" stroke-opacity=".5"/>
+  <path d="M86 1v27" stroke="#86dcd2" stroke-opacity=".38"/>
+  <g fill="#86dcd2" font-weight="600" font-size="11" text-anchor="middle" font-family="Segoe UI,Microsoft YaHei,sans-serif">
+    <text x="43" y="18.25">在线 PLAY</text>
+    <text x="128" y="18.25" fill="#fff3dc">WEBGL 2</text>
+  </g>
+</svg>

@@ -1,0 +1,29 @@
+{
+  "name": "genesis-2027",
+  "version": "1.0.0",
+  "description": "星阙 · 2027 跨年钟声与我的生日序章 | A real-time astronomical music box",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build && node scripts/portable.mjs",
+    "preview": "vite preview",
+    "render": "node scripts/render.mjs",
+    "encode": "node scripts/preview.mjs",
+    "qa": "node scripts/qa.mjs",
+    "audit:film": "node scripts/audit-film.mjs",
+    "test": "node scripts/check.mjs"
+  },
+  "dependencies": {
+    "qrcode-generator": "2.0.4",
+    "three": "0.180.0"
+  },
+  "devDependencies": {
+    "playwright-core": "^1.54.0",
+    "vite": "8.4.5",
+    "ws": "^8.18.3"
+  }
+}
